@@ -1,0 +1,36 @@
+# Entornos virtuales
+venv/
+.venv/
+backend/venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+
+# Modelos pesados e IA
+backend/models/*.pt
+backend/models/*.onnx
+backend/models/*.hdf5
+backend/runs/
+
+# Node y Frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.env.local
+.env.*.local
+
+# Archivos temporales y de log
+*.log
+.env
+backend/uploads/
+backend/evidence/
+
+# SO
+.DS_Store
+Thumbs.db

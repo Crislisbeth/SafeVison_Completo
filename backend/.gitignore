@@ -1,0 +1,26 @@
+@"
+# Entorno virtual
+venv/
+__pycache__/
+*.pyc
+
+# Modelos grandes
+models/*.pt
+models/*.onnx
+models/*.hdf5
+runs/
+
+# Archivos grandes
+*.dll
+*.pyd
+*.so
+
+# Temporales
+.env
+*.log
+uploads/
+evidence/
+
+# Node
+node_modules/
+"@ | Set-Content .gitignore -Encoding UTF8
